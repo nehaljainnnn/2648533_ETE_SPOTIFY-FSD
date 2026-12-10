@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* Green and black theme, close to Spotify */
+@theme {
+  --color-brand: #1db954;
+  --color-brand-light: #1ed760;
+  --color-ink: #121212;
+  --color-panel: #181818;
+  --color-card: #242424;
+  --color-elevated: #2a2a2a;
+  --color-muted: #b3b3b3;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-color: #4d4d4d transparent;
+  scrollbar-width: thin;
+}
+
+/* Hide the scrollbar on horizontal shelves but keep scrolling */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Green range sliders (seek bar, volume, single sliders) */
+input[type="range"].slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--color-brand) var(--fill, 0%), #4d4d4d var(--fill, 0%));
+  cursor: pointer;
+}
+input[type="range"].slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.5);
+}
+input[type="range"].slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* Two thumbs on one track (energy and year ranges in the builder) */
+.dual-range {
+  position: relative;
+  height: 28px;
+}
+.dual-range input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+.dual-range input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--color-brand);
+  cursor: grab;
+}
+.dual-range input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--color-brand);
+  cursor: grab;
+}
+
+/* Equaliser bars shown while music plays */
+@keyframes eq-bounce {
+  0%, 100% { transform: scaleY(0.25); }
+  50% { transform: scaleY(1); }
+}
+.eq-bar {
+  transform-origin: bottom;
+  animation: eq-bounce 0.9s ease-in-out infinite;
+}
+.eq-paused .eq-bar {
+  animation-play-state: paused;
+  transform: scaleY(0.25);
+}
+
+/* Slow turning vinyl behind the cover on Now Playing */
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+.spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+.spin-paused {
+  animation-play-state: paused;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 40px rgb(29 185 84 / 0.25); }
+  50% { box-shadow: 0 0 80px rgb(29 185 84 / 0.55); }
+}
+.glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+@keyframes fade-up {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.fade-up {
+  animation: fade-up 0.35s ease-out both;
+}
+
+@keyframes slide-in {
+  from { transform: translateY(-8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.toast-in {
+  animation: slide-in 0.2s ease-out;
+}
+
+/* Hover lift used by every card */
+.lift {
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgb(0 0 0 / 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar, .spin-slow, .glow, .fade-up, .toast-in { animation: none; }
+  .lift:hover { transform: none; }
+}

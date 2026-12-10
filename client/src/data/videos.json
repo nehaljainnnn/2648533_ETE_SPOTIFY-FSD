@@ -1,0 +1,72 @@
+[
+  {
+    "_id": "local-v1",
+    "playCount": 0,
+    "lastPlayed": null,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "description": "Official music video preview from Ed Sheeran.",
+    "trackTitle": "Shape of You",
+    "src": "https://video-ssl.itunes.apple.com/itunes-assets/Video128/v4/7d/20/97/7d20970d-1c88-e231-d482-fa3bf633b1c6/mzvf_558761094258746398.1920w.h264lc.U.p.m4v",
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/17/fa/65/17fa653c-53a3-1e10-150f-f591f5a3bcfa/GB1301600281.sca1.jpg/800x450bb.jpg",
+    "duration": 30,
+    "appleUrl": "https://music.apple.com/in/music-video/shape-of-you/1201244847?uo=4",
+    "source": "itunes"
+  },
+  {
+    "_id": "local-v2",
+    "playCount": 0,
+    "lastPlayed": null,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "description": "Official music video preview from The Weeknd.",
+    "trackTitle": "Blinding Lights",
+    "src": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/6a/e8/e0/6ae8e039-4855-c1ec-ab87-1a349010859a/mzvf_5162835731448030244.1920w.h264lc.U.p.m4v",
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/800x450bb.jpg",
+    "duration": 30,
+    "appleUrl": "https://music.apple.com/in/music-video/blinding-lights/1495409676?uo=4",
+    "source": "itunes"
+  },
+  {
+    "_id": "local-v3",
+    "playCount": 0,
+    "lastPlayed": null,
+    "title": "Levitating (feat. DaBaby)",
+    "artist": "Dua Lipa",
+    "description": "Official music video preview from Dua Lipa.",
+    "trackTitle": "Levitating",
+    "src": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/82/73/05/82730556-6dc6-86a0-04ce-61ef9d7546c0/mzvf_10894758220765802568.1920w.h264lc.U.p.m4v",
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/18/f2/fc/18f2fc67-dc55-3b61-fe4f-c384bf08c53b/GB1302000726.sca1.jpg/800x450bb.jpg",
+    "duration": 30,
+    "appleUrl": "https://music.apple.com/in/music-video/levitating-feat-dababy/1534312182?uo=4",
+    "source": "itunes"
+  },
+  {
+    "_id": "local-v4",
+    "playCount": 0,
+    "lastPlayed": null,
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "description": "Official music video preview from Glass Animals.",
+    "trackTitle": "Heat Waves",
+    "src": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/16/6a/59/166a59c7-1a68-f86c-4775-5ac6587aaf2a/mzvf_15041381053737364344.1920w.h264lc.U.p.m4v",
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/64/77/8f/64778f10-3eb8-d707-bce7-b19d841e0ccf/20UMGIM43783.crop.jpg/800x450bb.jpg",
+    "duration": 30,
+    "appleUrl": "https://music.apple.com/in/music-video/heat-waves/1520434039?uo=4",
+    "source": "itunes"
+  },
+  {
+    "_id": "local-v5",
+    "playCount": 0,
+    "lastPlayed": null,
+    "title": "Calm Down",
+    "artist": "Rema & Selena Gomez",
+    "description": "Official music video preview from Rema & Selena Gomez.",
+    "trackTitle": "Calm Down",
+    "src": "https://video-ssl.itunes.apple.com/itunes-assets/Video122/v4/07/bb/e3/07bbe37b-0bfe-63ca-8cb0-cea9fd73ddcf/mzvf_1063959627644775571.1920w.h264lc.U.p.m4v",
+    "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/a2/b0/20/a2b0205a-9d7e-fbbd-960e-55356bcf3768/22UMGIM95879.crop.jpg/800x450bb.jpg",
+    "duration": 30,
+    "appleUrl": "https://music.apple.com/in/music-video/calm-down/1643167420?uo=4",
+    "source": "itunes"
+  }
+]
