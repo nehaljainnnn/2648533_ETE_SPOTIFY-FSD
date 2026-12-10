@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Midnight Static (Visualiser)",
+    "artist": "Neon Harbor",
+    "description": "Live waveform visualiser for the Neon Harbor single.",
+    "trackTitle": "Midnight Static",
+    "src": "media/videos/midnight-static-video.mp4",
+    "poster": "media/videos/midnight-static-video.jpg",
+    "duration": 16
+  },
+  {
+    "title": "Pulse Runner (Spectrum Video)",
+    "artist": "Voltline",
+    "description": "Frequency spectrum video made for the Overclock album launch.",
+    "trackTitle": "Pulse Runner",
+    "src": "media/videos/pulse-runner-video.mp4",
+    "poster": "media/videos/pulse-runner-video.jpg",
+    "duration": 16
+  },
+  {
+    "title": "Deep Blue Hours (Ambient Scope)",
+    "artist": "Arctic Drift",
+    "description": "A slow, calming vector scope visual for late night listening.",
+    "trackTitle": "Deep Blue Hours",
+    "src": "media/videos/deep-blue-hours-video.mp4",
+    "poster": "media/videos/deep-blue-hours-video.jpg",
+    "duration": 16
+  },
+  {
+    "title": "Golden Hour Bus (Lyric Mood Clip)",
+    "artist": "Juniper Lane",
+    "description": "Short mood clip with frequency bars for the Window Seat era.",
+    "trackTitle": "Golden Hour Bus",
+    "src": "media/videos/golden-hour-bus-video.mp4",
+    "poster": "media/videos/golden-hour-bus-video.jpg",
+    "duration": 16
+  }
+]
